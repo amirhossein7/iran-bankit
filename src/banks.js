@@ -224,7 +224,7 @@ const banks = [
     nameEn: 'Bank Gardeshgari',
     nameFa: 'گردشگری',
     ibanCode: ['064'],
-    cardPrefixes: [],
+    cardPrefixes: ['505416'],
   },
   // {
   //   id: 'hekmat',
