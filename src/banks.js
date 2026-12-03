@@ -133,7 +133,7 @@ const banks = [
     nameEn: 'Etebari Tosee Credit Institution',
     nameFa: 'موسسه اعتباری توسعه',
     ibanCode: ['051'],
-    cardPrefixes: [],
+    cardPrefixes: ['628157'],
   },
   {
     id: 'karafarin',
