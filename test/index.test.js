@@ -48,6 +48,7 @@ assertId('Bank Saman card (621986*)  → saman', getBankByCard('6219860012345678
 assertId('Bank Mellat (610433*)      → mellat', getBankByCard('6104330000000000'), 'mellat');
 assertId('Bank Meli  (603799*)       → meli',   getBankByCard('6037990000000000'), 'meli');
 assertId('Bank Dey   (502938*)       → dey',    getBankByCard('5029380000000000'), 'dey');
+assertId('Bank Khavarmianeh (585947*) → khavarmianeh', getBankByCard('5859470000000000'), 'khavarmianeh');
 assertId('Bank Ayandeh (636214*)     → ayandeh',getBankByCard('6362140000000000'), 'ayandeh');
 assertId('Unknown prefix             → null',   getBankByCard('1234560000000000'), null);
 
@@ -62,6 +63,7 @@ assertId('IBAN 066 → dey (not meli)', getBankByIban('IR24066000000000000000000
 assertId('IBAN 056 → saman (Blu Bank uses Saman IBAN)', getBankByIban('IR240560000000000000000000'), 'saman');
 assertId('IBAN 062 → ayandeh', getBankByIban('IR240620000000000000000000'), 'ayandeh');
 assertId('IBAN 012 → mellat',  getBankByIban('IR240120000000000000000000'), 'mellat');
+assertId('IBAN 078 → khavarmianeh', getBankByIban('IR240780000000000000000000'), 'khavarmianeh');
 
 // Without IR prefix (24 digits)
 assertId('IBAN without IR prefix', getBankByIban('240170000000000000000000'), 'meli');
@@ -91,6 +93,7 @@ console.log('\n=== getAllBanks ===');
 assert('Returns array', Array.isArray(getAllBanks()), true);
 assert('Contains meli', getAllBanks().some(b => b.id === 'meli'), true);
 assert('Contains blu',  getAllBanks().some(b => b.id === 'blu'), true);
+assert('Contains khavarmianeh', getAllBanks().some(b => b.id === 'khavarmianeh'), true);
 
 console.log('\n=== formatToIban ===');
 assert('Full 24 digits', formatToIban('240170012345678901234567'), '24 0170 0123 4567 8901 2345 67');

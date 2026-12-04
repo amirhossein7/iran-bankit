@@ -35,6 +35,7 @@ const ID_TO_FILE = {
   'dey':          'day.svg',
   'iran-zamin':   'iranzamin.svg',
   'resalat':      'resalat.svg',
+  'khavarmianeh': 'khavarmianeh.svg',
   'ghavamin':     'ghavvamin.svg',
 };
 

@@ -32,6 +32,7 @@ const _LOGO_IDS = new Set([
   "dey",
   "iran-zamin",
   "resalat",
+  "khavarmianeh",
   "ghavamin",
 ]);
 
@@ -253,6 +254,13 @@ const banks = [
     nameFa: 'رسالت',
     ibanCode: ['070'],
     cardPrefixes: ['504172'],
+  },
+  {
+    id: 'khavarmianeh',
+    nameEn: 'Bank Khavarmianeh',
+    nameFa: 'خاورمیانه',
+    ibanCode: ['078'],
+    cardPrefixes: ['585947'],
   },
   // {
   //   id: 'ghavamin',
